@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/Programing%20File/MLFlow/mlruns/0/f625cf2b89ba4f1294079ddf215a92e1/artifacts
+end_time: 1777221884121
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f625cf2b89ba4f1294079ddf215a92e1
+run_name: charming-cat-112
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777221880403
+status: 3
+tags: []
+user_id: USER

@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/Programing%20File/MLFlow/mlruns/0/20a96003041c44ca9681cc50bee28b55/artifacts
+end_time: 1777221957008
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 20a96003041c44ca9681cc50bee28b55
+run_name: shivering-skink-50
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777221953835
+status: 3
+tags: []
+user_id: USER

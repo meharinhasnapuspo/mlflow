@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/Programing%20File/MLFlow/mlruns/0/429d8808a21b468ab605d814bc33015f/artifacts
+end_time: 1777221577934
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 429d8808a21b468ab605d814bc33015f
+run_name: inquisitive-yak-657
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777221573232
+status: 3
+tags: []
+user_id: USER
